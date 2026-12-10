@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "tebukuro-deploy-trigger",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // GitHub の schedule は何時間も遅れることがあるので、Cloudflare の Cron Trigger で
+  // tebukuro.me の Deploy ワークフローを workflow_dispatch で起動する。
+  // 00:05 JST（Wikipedia の選り抜き記事が 0:00 JST に切り替わった少し後）。cron は UTC で書く。
+  "triggers": {
+    "crons": ["5 15 * * *"]
+  },
+  // fetch ハンドラーは持たない。URL も出さない（外から起動できないようにする）。
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true
+  }
+  // Secret: GITHUB_TOKEN（fine-grained PAT。対象リポジトリはこの repo だけ、権限は Actions: Read and write）
+  //   npx wrangler secret put GITHUB_TOKEN
+}
