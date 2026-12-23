@@ -41,7 +41,7 @@ export const WORKS: LinkCard[] = [
     desc: 'アラートが無限に出るので閲覧注意。',
   },
   {
-    href: 'https://github.com/tebukurokun/rj-link-converter',
+    href: 'https://github.com/tebukurokun/dlsite-link-converter',
     label: 'EXTENSION',
     title: 'DLsite Link Converter',
     icon: 'rj-link-converter.svg',
@@ -87,7 +87,7 @@ export const WORKS: LinkCard[] = [
     label: 'MUSIC',
     title: 'Harmonic Bench',
     icon: 'harmonic-bench.svg',
-    desc: '鍵盤で音を鳴らしながら、和音名・周波数・音程を確かめられる音楽理論の実験アプリ。',
+    desc: '鍵盤で音を鳴らしながら、和音名・周波数・音程を確かめられるアプリ。',
   },
   {
     href: 'http://vigo56of62tvv2tkkqu5rtarkwsyrd4kkj267ijkouh7wjftk2h25oid.onion/',
